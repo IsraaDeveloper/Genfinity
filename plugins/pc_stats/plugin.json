@@ -1,0 +1,11 @@
+{
+    "name": "PC Stats Monitor",
+    "version": "1.0.0",
+    "description": "Monitor system resources like CPU, RAM, and Disk space.",
+    "commands": [
+        "get_pc_stats"
+    ],
+    "requirements": [
+        "psutil"
+    ]
+}
